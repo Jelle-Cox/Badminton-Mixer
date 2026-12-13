@@ -1,4 +1,4 @@
-const CACHE = 'badminton-mix-v3';
+const CACHE = 'badminton-mix-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
@@ -16,5 +16,6 @@ self.addEventListener('fetch', event => {
     return response;
   }).catch(() => caches.match(event.request).then(hit => hit || (event.request.mode === 'navigate' ? caches.match('./index.html') : Response.error()))));
 });
+
 
 
