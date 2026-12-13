@@ -1,11 +1,11 @@
 # Badminton Mixer
 
-A personal badminton rotation app for 4–10 players. It runs in the browser and can be added to an iPhone Home Screen.
+A personal badminton rotation app for 4–12 players. It runs in the browser and can be added to an iPhone Home Screen.
 
 ## Using the app
 
 - Tap a player to include or exclude them. Add extra players using the name field.
-- Select 4–10 players and generate a round. Generate the next round when you are ready; use **Undo round** to remove the most recent one.
+- Select 4–12 players and generate a round. Generate the next round when you are ready; use **Undo round** to remove the most recent one.
 - Session balance shows games played and scorekeeping turns. Expand a round in session history to see its matches. Reset the session to clear the rounds and statistics while keeping the player list.
 - Open the menu to change the language (Dutch or English) or select a theme. Dutch and Dark are the defaults.
 
@@ -20,6 +20,8 @@ The rotation prioritizes new doubles partnerships, then less-repeated partnershi
 | 8 | Two doubles matches |
 | 9 | Two doubles matches and one scorekeeper |
 | 10 | Two doubles and one singles match |
+| 11 | Two doubles and one singles match, plus one scorekeeper |
+| 12 | Three doubles matches |
 
 ## iPhone
 
