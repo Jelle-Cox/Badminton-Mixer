@@ -9,7 +9,7 @@ A personal badminton rotation app for 4–10 players. It runs in the browser and
 - Session balance shows games played and scorekeeping turns. Expand a round in session history to see its matches. Reset the session to clear the rounds and statistics while keeping the player list.
 - Open the menu to change the language (Dutch or English) or select a theme. Dutch and Dark are the defaults.
 
-The rotation aims to vary doubles partners and opponents and balance singles and scorekeeping over the session. It does not guarantee that every possible pairing occurs.
+The rotation prioritizes new doubles partnerships, then less-repeated partnerships. It also considers opponents, singles and scorekeeping when choosing between comparable rounds. It samples possible rounds and does not guarantee that every partnership will occur.
 
 | Players | Each round |
 | --- | --- |
