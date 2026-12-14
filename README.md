@@ -6,6 +6,7 @@ A personal badminton rotation app for 4–12 players. It runs in the browser and
 
 - Tap a player to include or exclude them. Add extra players using the name field.
 - Select 4–12 players and generate a round. Generate the next round when you are ready; use **Undo round** to remove the most recent one.
+- To change the current round, tap a player's name and choose another player to swap their assignments. Use the menu switch to enable or disable swapping.
 - Session balance shows games played and scorekeeping turns. Expand a round in session history to see its matches. Reset the session to clear the rounds and statistics while keeping the player list.
 - Open the menu to change the language (Dutch or English) or select a theme. Dutch and Dark are the defaults.
 
